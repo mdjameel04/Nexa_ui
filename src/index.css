@@ -1,0 +1,55 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+
+@theme {
+  /* Light mode */
+  --color-background: var(--color-zinc-300);        /* slate-50 */
+  --color-foreground: #0f172a;        /* slate-900 */
+
+  --color-primary: #2563eb;           /* blue-600 */
+  --color-primary-foreground: #ffffff;
+
+  --color-secondary: #0ea5e9;          /* sky-500 */
+
+  --color-destructive: #dc2626;        /* red-600 */
+  --color-warning: #f59e0b;            /* amber-500 */
+
+  --color-muted: #e5e7eb;              /* gray-200 */
+  --color-muted-foreground: #6b7280;  /* gray-500 */
+
+  --color-shadow: rgba(0, 0, 0, 0.12);
+  --color-highlight: rgba(255, 255, 255, 0.9);
+
+  --shadow-raised: 0 4px 10px var(--color-shadow);
+  --shadow-inset: inset 0 2px 4px var(--color-shadow);
+}
+
+
+@layer theme {
+  .dark {
+    --color-background: #020617;        /* slate-950 */
+    --color-foreground: #e5e7eb;        /* gray-200 */
+
+    --color-primary: #60a5fa;           /* blue-400 */
+    --color-primary-foreground: #020617;
+
+    --color-secondary: #38bdf8;          /* sky-400 */
+
+    --color-destructive: #f87171;        /* red-400 */
+    --color-warning: #fbbf24;            /* amber-400 */
+
+    --color-muted: #1e293b;              /* slate-800 */
+    --color-muted-foreground: #94a3b8;  /* slate-400 */
+
+    --color-shadow: rgba(0, 0, 0, 0.6);
+    --color-highlight: rgba(255, 255, 255, 0.06);
+  }
+}
+
+@layer base {
+  html,
+  body {
+    @apply bg-background text-foreground;
+  }
+}

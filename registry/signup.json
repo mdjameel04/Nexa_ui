@@ -1,0 +1,10 @@
+{
+  "name": "signup",
+  "type": "component",
+  "files": [
+    {
+      "source": "src/components/signup/signup.tsx",
+      "target": "components/signup.tsx"
+    }
+  ]
+}

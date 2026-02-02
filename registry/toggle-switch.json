@@ -1,0 +1,16 @@
+{
+  "name": "toggle-switch",
+  "type": "component",
+  "title": "Toggle Switch",
+  "description": "A controlled toggle switch component.",
+  "docs": {
+    "route": "/docs/toggle-switch",
+    "file": "ToggleSwitchDocs"
+  },
+  "files": [
+    {
+      "source": "src/components/toggleSwitch/toggle-switch.tsx",
+      "target": "components/toggle-switch.tsx"
+    }
+  ]
+}

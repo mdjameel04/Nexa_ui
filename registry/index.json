@@ -1,0 +1,29 @@
+{
+  "name": "nexa-ui",
+  "components": [
+    {
+      "name": "button",
+      "path": "src/components/button"
+    },
+    {
+      "name": "card",
+      "path": "src/components/card"
+    },
+    {
+      "name": "input",
+      "path": "src/components/inputLabel"
+    },
+    {
+      "name": "toggle-switch",
+      "path": "src/components/toggleSwitch"
+    },
+    {
+      "name": "scroll-area",
+      "path": "src/components/scrollArea"
+    },
+    {
+      "name": "signup",
+      "path": "src/components/signup"
+    }
+  ]
+}

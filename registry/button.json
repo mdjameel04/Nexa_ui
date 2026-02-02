@@ -1,0 +1,16 @@
+{
+  "name": "button",
+  "type": "component",
+  "title": "Button",
+  "description": "A reusable button component built with shadcn-style patterns.",
+  "docs": {
+    "route": "/docs/button",
+    "file": "ButtonDocs"
+  },
+  "files": [
+    {
+      "source": "src/components/button/button.tsx",
+      "target": "components/button.tsx"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "input",
+  "type": "component",
+  "title": "Input",
+  "description": "A styled input field component.",
+  "docs": {
+    "route": "/docs/input",
+    "file": "InputLabelDocs"
+  },
+  "files": [
+    {
+      "source": "src/components/inputLabel/input.tsx",
+      "target": "components/input.tsx"
+    }
+  ]
+}

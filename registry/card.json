@@ -1,0 +1,17 @@
+{
+  "name": "card",
+  "type": "component",
+  "title": "Card",
+  "description": "A flexible container for grouping content.",
+  "docs": {
+    "route": "/docs/card",
+    "file": "CardDocs"
+  },
+  "files": [
+    {
+      "source": "src/components/card/card.tsx",
+      "target": "components/card.tsx"
+    }
+  ],
+  "dependencies": ["class-variance-authority"]
+}

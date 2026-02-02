@@ -1,0 +1,10 @@
+{
+  "name": "utils",
+  "type": "utility",
+  "files": [
+    {
+      "source": "src/lib/utils.ts",
+      "target": "lib/utils.ts"
+    }
+  ]
+}
